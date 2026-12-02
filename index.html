@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADA KEBAB PIZZA Na Poříčí | Praha 1 – Petrská čtvrť</title>
+  <meta name="description" content="ADA KEBAB & PIZZA na adrese Na Poříčí 1069/21, Praha 1. Šťavnatý kebab v tureckém chlebu i tortille, kebab boxy, talíře s hranolky a 40cm pizza. Hodnocení 4,6 ★." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161311'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='12' font-weight='bold' fill='%23E5A435' font-family='sans-serif'%3EADA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            grill: '#161311',
+            cream: '#FAF6F0',
+            surface: '#FFFFFF',
+            sand: '#EFE8DC',
+            spice: '#C83E2B',
+            spicehover: '#A83222',
+            goldcrust: '#E5A435',
+            ink: '#1A1512',
+            muted: '#61564E',
+            borderwarm: '#E4DBD0',
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { background-color: #FAF6F0; color: #1A1512; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .font-display { font-family: 'Bricolage Grotesque', system-ui, sans-serif; letter-spacing: -0.02em; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FastFoodRestaurant",
+      "name": "ADA KEBAB PIZZA Na Poříčí",
+      "servesCuisine": ["Turkish", "Kebab", "Pizza"],
+      "telephone": "+420773490044",
+      "email": "info@adakebab.cz",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Na Poříčí 1069/21",
+        "addressLocality": "Praha 1",
+        "postalCode": "110 00",
+        "addressCountry": "CZ"
+      },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "303" }
+    }
+  </script>
+</head>
+<body class="bg-cream text-ink selection:bg-spice selection:text-white">
+
+  <header class="sticky top-0 z-40 bg-grill/95 backdrop-blur border-b border-white/10 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-spice text-white font-display font-extrabold text-xs flex items-center justify-center shrink-0">ADA</div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-base sm:text-lg text-white">ADA KEBAB &amp; PIZZA</div>
+          <div class="text-[11px] text-white/65">Na Poříčí 1069/21 · Praha 1</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/75">
+        <a href="#menu" class="hover:text-white transition-colors" data-cs="Menu &amp; Ceny" data-en="Menu &amp; Prices">Menu &amp; Ceny</a>
+        <a href="#recenze" class="hover:text-white transition-colors" data-cs="Hodnocení 4,6 ★" data-en="4.6 ★ Reviews">Hodnocení 4,6 ★</a>
+        <a href="#kontakt" class="hover:text-white transition-colors" data-cs="Kontakt &amp; Mapa" data-en="Location">Kontakt &amp; Mapa</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="lang-toggle" type="button" class="px-3 py-2 rounded-xl border border-white/20 bg-white/10 text-xs font-bold text-white hover:bg-white/15 transition-colors">EN</button>
+        <a href="tel:+420773490044" class="hidden sm:inline-flex items-center bg-spice hover:bg-spicehover text-white text-sm font-bold px-4 py-2.5 rounded-xl transition-colors tabular-nums">
+          +420 773 490 044
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl border border-white/20 bg-white/10 text-white" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-grill px-4 py-4 space-y-1.5">
+      <a href="#menu" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10" data-cs="Menu &amp; Ceny" data-en="Menu &amp; Prices">Menu &amp; Ceny</a>
+      <a href="#recenze" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10" data-cs="Recenze" data-en="Reviews">Recenze</a>
+      <a href="#kontakt" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10" data-cs="Kde nás najdete" data-en="Location">Kde nás najdete</a>
+      <a href="tel:+420773490044" class="mt-2 block w-full text-center bg-spice text-white text-sm font-bold py-2.5 rounded-xl tabular-nums">+420 773 490 044</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="bg-grill text-white py-10 sm:py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium">
+            <span class="text-goldcrust">★★★★★</span>
+            <span class="font-bold tabular-nums">4,6</span>
+            <span class="text-white/75" data-cs="· 303 recenzí na Google · Na Poříčí, Praha 1" data-en="· 303 Google reviews · Na Poříčí, Prague 1">· 303 recenzí na Google · Na Poříčí, Praha 1</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.06]" data-cs="Šťavnatý kebab, dürüm i 40cm pizza Na Poříčí" data-en="Juicy Döner Kebab, Dürüm &amp; 40cm Pizza on Na Poříčí">
+            Šťavnatý kebab, dürüm i 40cm pizza Na Poříčí
+          </h1>
+
+          <p class="text-[15px] sm:text-lg text-white/75 leading-relaxed max-w-xl" data-cs="Kousek od Bílé labutě a Masarykova nádraží. Čerstvé turecké pečivo, šťavnaté maso, balkánský sýr, domácí dresinky a přátelská obsluha až do noci." data-en="Steps from Bílá labuť &amp; Masarykovo nádraží. Fresh Turkish bread, juicy döner meat, Balkan cheese, house dressings, and friendly service until late.">
+            Kousek od Bílé labutě a Masarykova nádraží. Čerstvé turecké pečivo, šťavnaté maso, balkánský sýr, domácí dresinky a přátelská obsluha až do noci.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center bg-spice hover:bg-spicehover text-white font-bold px-6 py-3.5 rounded-xl transition-colors" data-cs="Zobrazit menu a ceny" data-en="View Menu &amp; Prices">
+              Zobrazit menu a ceny
+            </a>
+            <a href="tel:+420773490044" class="w-full sm:w-auto inline-flex items-center justify-center bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/20 transition-colors tabular-nums">
+              +420 773 490 044
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 bg-white/5 flex flex-col">
+            <div class="p-4 sm:p-8 aspect-[16/10] sm:aspect-[4/3] flex items-center justify-center">
+              <div class="w-full h-full rounded-xl sm:rounded-2xl border-2 border-dashed border-white/20 flex flex-col items-center justify-center text-center px-5 py-6">
+                <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center text-goldcrust mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/></svg>
+                </div>
+                <div class="font-display text-lg font-bold text-white" data-cs="Prostor pro fotku kebabu a pizzy" data-en="Space for Your Kebab &amp; Pizza Photo">Prostor pro fotku kebabu a pizzy</div>
+                <p class="text-xs text-white/65 mt-1 max-w-xs" data-cs="Zde doplníme autentické fotky provozovny Na Poříčí 21" data-en="Ready for real photos from Na Poříčí 21">Zde doplníme autentické fotky provozovny Na Poříčí 21</p>
+              </div>
+            </div>
+            <div class="border-t border-white/10 px-5 py-3.5 flex items-center justify-between text-xs text-white/75">
+              <span class="font-semibold text-goldcrust" data-cs="Bílá labuť / Masarykovo nádraží" data-en="Near Bílá labuť &amp; Masarykovo nádraží">Bílá labuť / Masarykovo nádraží</span>
+              <span>Praha 1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="py-12 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-spice mb-1.5" data-cs="Orientační jídelní lístek" data-en="Menu &amp; Prices">Orientační jídelní lístek</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink" data-cs="Kebab, Dürüm, Boxy &amp; Pizza 40 cm" data-en="Kebab, Dürüm, Boxes &amp; 40cm Pizza">Kebab, Dürüm, Boxy &amp; Pizza 40 cm</h2>
+          </div>
+          <div class="grid grid-cols-3 sm:inline-flex p-1 rounded-xl bg-sand border border-borderwarm">
+            <button type="button" data-tab="doner" class="menu-tab px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-grill text-white transition-colors">Döner &amp; Dürüm</button>
+            <button type="button" data-tab="box" class="menu-tab px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-muted hover:text-ink transition-colors" data-cs="Box &amp; Talíře" data-en="Box &amp; Plates">Box &amp; Talíře</button>
+            <button type="button" data-tab="pizza" class="menu-tab px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-muted hover:text-ink transition-colors">Pizza 40 cm</button>
+          </div>
+        </div>
+
+        <div id="tab-doner" class="menu-panel rounded-2xl bg-surface border border-borderwarm p-5 sm:p-8 shadow-sm">
+          <div class="grid md:grid-cols-2 gap-x-10 gap-y-4 text-sm sm:text-base tabular-nums">
+            <div class="flex justify-between gap-4 pb-3 border-b border-borderwarm">
+              <div>
+                <div class="font-bold text-ink">Döner Klasik</div>
+                <p class="text-xs text-muted" data-cs="Maso, salát, dresink, turecký chléb" data-en="Meat, fresh salad, dressing, Turkish bread">Maso, salát, dresink, turecký chléb</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">~200 Kč</span>
+            </div>
+            <div class="flex justify-between gap-4 pb-3 border-b border-borderwarm">
+              <div>
+                <div class="font-bold text-ink" data-cs="Döner se sýrem / Jen maso" data-en="Döner with Cheese / All Meat">Döner se sýrem / Jen maso</div>
+                <p class="text-xs text-muted" data-cs="S balkánským sýrem (210 Kč) nebo extra maso (230 Kč)" data-en="With Balkan cheese (210 Kč) or meat-only (230 Kč)">S balkánským sýrem (210 Kč) nebo extra maso (230 Kč)</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">210 – 230 Kč</span>
+            </div>
+            <div class="flex justify-between gap-4 pb-3 border-b border-borderwarm">
+              <div>
+                <div class="font-bold text-ink">Dürüm Klasik / se sýrem</div>
+                <p class="text-xs text-muted" data-cs="V tortille se salátem a omáčkou" data-en="Rolled tortilla wrap with salad &amp; sauce">V tortille se salátem a omáčkou</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">210 – 230 Kč</span>
+            </div>
+            <div class="flex justify-between gap-4 pb-3 border-b border-borderwarm">
+              <div>
+                <div class="font-bold text-ink">Menu Döner / Menu Dürüm</div>
+                <p class="text-xs text-muted" data-cs="Kebab nebo dürüm + hranolky + Coca-Cola 0,3 l" data-en="Kebab or dürüm + fries + Coca-Cola 0.3l">Kebab nebo dürüm + hranolky + Coca-Cola 0,3 l</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">290 – 300 Kč</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-box" class="menu-panel hidden rounded-2xl bg-surface border border-borderwarm p-5 sm:p-8 shadow-sm">
+          <div class="grid md:grid-cols-2 gap-x-10 gap-y-4 text-sm sm:text-base tabular-nums">
+            <div class="flex justify-between gap-4 pb-3 border-b border-borderwarm">
+              <div>
+                <div class="font-bold text-ink" data-cs="Kebab Box s hranolky" data-en="Kebab Box with Fries">Kebab Box s hranolky</div>
+                <p class="text-xs text-muted" data-cs="Maso, salát, dresink, hranolky (Box Menu s pitím ~250 Kč)" data-en="Meat, salad, dressing, fries (Box Menu with drink ~250 Kč)">Maso, salát, dresink, hranolky (Box Menu s pitím ~250 Kč)</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">~190 Kč</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <div>
+                <div class="font-bold text-ink" data-cs="Kebab talíř (s chlebem nebo hranolky)" data-en="Kebab Plate (with Bread or Fries)">Kebab talíř (s chlebem nebo hranolky)</div>
+                <p class="text-xs text-muted" data-cs="Velká porce na talíři s přílohou a dresinkem" data-en="Full plate with bread or crispy fries &amp; dressing">Velká porce na talíři s přílohou a dresinkem</p>
+              </div>
+              <span class="font-bold text-spice shrink-0">230 – 240 Kč</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-pizza" class="menu-panel hidden rounded-2xl bg-surface border border-borderwarm p-5 sm:p-8 shadow-sm">
+          <div class="flex justify-between items-center gap-4 text-sm sm:text-base tabular-nums">
+            <div>
+              <div class="font-bold text-ink" data-cs="Čerstvě pečená Pizza (40 cm)" data-en="Freshly Baked 40cm Pizza">Čerstvě pečená Pizza (40 cm)</div>
+              <p class="text-xs sm:text-sm text-muted mt-0.5" data-cs="Döner Pizza, Salami a další oblíbené druhy z pece" data-en="Döner Pizza, Salami, and classic favorites">Döner Pizza, Salami a další oblíbené druhy z pece</p>
+            </div>
+            <span class="font-bold text-spice shrink-0" data-cs="od 340 Kč" data-en="from 340 Kč">od 340 Kč</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="recenze" class="py-12 sm:py-16 bg-sand border-y border-borderwarm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <div class="text-amber-500 text-base">★★★★★ <span class="text-ink font-bold tabular-nums ml-1">4,6 / 5 (303 recenzí na Google)</span></div>
+          <h2 class="font-display text-3xl font-bold text-ink" data-cs="Výrazná chuť, čerstvé pečivo a milá obsluha" data-en="Bold Flavor, Fresh Bread &amp; Friendly Service">Výrazná chuť, čerstvé pečivo a milá obsluha</h2>
+          <p class="text-sm sm:text-base text-muted" data-cs="Hosté si pochvalují šťavnaté maso, čisté prostředí, čerstvé pečivo a ochotnou obsluhu v centru Prahy." data-en="Guests praise the juicy meat, clean shop, fresh Turkish bread, and warm service right in Prague 1.">Hosté si pochvalují šťavnaté maso, čisté prostředí, čerstvé pečivo a ochotnou obsluhu v centru Prahy.</p>
+        </div>
+        <a href="https://www.google.com/maps/search/ADA+KEBAB+Na+Po%C5%99%C3%AD%C4%8D%C3%AD+1069%2F21+Praha+1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-surface hover:bg-cream text-ink font-semibold text-sm px-5 py-3 rounded-xl border border-borderwarm shrink-0 transition-colors" data-cs="Recenze na Google →" data-en="Google Reviews →">Recenze na Google →</a>
+      </div>
+    </section>
+
+    <section id="kontakt" class="py-12 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 rounded-2xl bg-surface border border-borderwarm p-6 sm:p-8 space-y-5 shadow-sm">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-spice mb-1.5" data-cs="Kontakt" data-en="Contact">Kontakt</div>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink">ADA KEBAB &amp; PIZZA</h2>
+            <p class="text-sm text-muted mt-1">Na Poříčí 1069/21, 110 00 Praha 1</p>
+          </div>
+          <div class="space-y-3 text-sm sm:text-base tabular-nums">
+            <div>
+              <div class="text-xs text-muted" data-cs="Telefon" data-en="Phone">Telefon</div>
+              <a href="tel:+420773490044" class="font-bold text-lg text-ink hover:text-spice">+420 773 490 044</a>
+            </div>
+            <div>
+              <div class="text-xs text-muted">E-mail</div>
+              <a href="mailto:info@adakebab.cz" class="font-medium text-ink hover:text-spice break-all">info@adakebab.cz</a>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-borderwarm bg-sand min-h-[320px] shadow-sm">
+          <iframe
+            title="Mapa: ADA KEBAB PIZZA, Na Poříčí 1069/21, Praha 1"
+            src="https://maps.google.com/maps?q=ADA%20KEBAB%20Na%20Po%C5%99%C3%AD%C4%8D%C3%AD%201069%2F21%2C%20Praha%201&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[340px] border-0"
+            loading="eager"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-grill text-white/80 pt-10 pb-24 sm:py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between gap-4 text-sm">
+      <div>
+        <div class="font-display font-bold text-white text-base">ADA KEBAB PIZZA Na Poříčí</div>
+        <div class="text-xs text-white/65">Na Poříčí 1069/21, 110 00 Praha 1 · IČO: 22554009</div>
+      </div>
+      <div class="sm:text-right text-xs text-white/65 tabular-nums">+420 773 490 044 · info@adakebab.cz</div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-grill/95 backdrop-blur border-t border-white/15 px-3 py-2.5">
+    <div class="grid grid-cols-2 gap-2.5 tabular-nums">
+      <a href="tel:+420773490044" class="inline-flex items-center justify-center bg-spice text-white text-xs font-bold py-3 rounded-xl" data-cs="Zavolat" data-en="Call Us">Zavolat</a>
+      <a href="#menu" class="inline-flex items-center justify-center bg-white/10 text-white border border-white/20 text-xs font-semibold py-3 rounded-xl" data-cs="Menu &amp; Ceny" data-en="Menu &amp; Prices">Menu &amp; Ceny</a>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.menu-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.menu-tab').forEach(t => {
+          const active = t.dataset.tab === target;
+          t.className = `menu-tab px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${active ? 'bg-grill text-white' : 'text-muted hover:text-ink'}`;
+        });
+        document.querySelectorAll('.menu-panel').forEach(p => p.classList.toggle('hidden', p.id !== `tab-${target}`));
+      });
+    });
+
+    let lang = 'cs';
+    document.getElementById('lang-toggle').addEventListener('click', (e) => {
+      lang = lang === 'cs' ? 'en' : 'cs';
+      e.currentTarget.textContent = lang === 'cs' ? 'EN' : 'CZ';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-cs]').forEach(el => { el.innerHTML = el.dataset[lang]; });
+    });
+
+    const mBtn = document.getElementById('mobile-menu-btn');
+    const mMenu = document.getElementById('mobile-menu');
+    mBtn.addEventListener('click', () => mMenu.classList.toggle('hidden'));
+    mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>
